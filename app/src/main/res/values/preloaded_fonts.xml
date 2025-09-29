@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/inter_tight</item>
+        <item>@font/inter_tight_bold</item>
+        <item>@font/inter_tight_semibold</item>
+        <item>@font/inter_tight_thin</item>
+        <item>@font/konkhmer_sleokchher</item>
+    </array>
+</resources>
