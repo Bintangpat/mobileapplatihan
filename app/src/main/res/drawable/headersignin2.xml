@@ -3,7 +3,7 @@
 <item>
     <shape
         android:shape="oval"
-        android:opticalInsetLeft="">
+        android:opticalInsetLeft="100dp">
         <solid android:color="@color/colorBackground"/>
     </shape>
 </item>
